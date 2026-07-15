@@ -1,0 +1,30 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python and local tooling
+.venv/
+.agents/
+.idea/
+.vscode/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local logs and generated runtime data
+*.log
+data/audit/
+data/streamlit_server.*.log
+
+# Local/imported MovieLens CSVs. Keep these on your machine, not GitHub.
+data/supabase_import/
