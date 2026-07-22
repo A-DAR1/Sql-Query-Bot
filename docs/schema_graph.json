@@ -1,0 +1,44 @@
+{
+  "description": "MovieLens analytics schema",
+  "tables": {
+    "movies": {
+      "description": "One row per movie.",
+      "columns": [
+        {"name": "movie_id", "type": "bigint", "description": "MovieLens movie identifier"},
+        {"name": "title", "type": "text", "description": "Movie title, usually including a release year"},
+        {"name": "genres", "type": "text", "description": "Pipe-separated MovieLens genres"}
+      ]
+    },
+    "ratings": {
+      "description": "User ratings for movies.",
+      "columns": [
+        {"name": "user_id", "type": "bigint"},
+        {"name": "movie_id", "type": "bigint"},
+        {"name": "rating", "type": "numeric(2,1)"},
+        {"name": "rated_at", "type": "timestamptz"}
+      ]
+    },
+    "tags": {
+      "description": "Free-text tags assigned by users.",
+      "columns": [
+        {"name": "user_id", "type": "bigint"},
+        {"name": "movie_id", "type": "bigint"},
+        {"name": "tag", "type": "text"},
+        {"name": "tagged_at", "type": "timestamptz"}
+      ]
+    },
+    "links": {
+      "description": "External identifiers for movies.",
+      "columns": [
+        {"name": "movie_id", "type": "bigint"},
+        {"name": "imdb_id", "type": "bigint"},
+        {"name": "tmdb_id", "type": "bigint"}
+      ]
+    }
+  },
+  "relationships": [
+    {"from": "ratings.movie_id", "to": "movies.movie_id", "cardinality": "many-to-one"},
+    {"from": "tags.movie_id", "to": "movies.movie_id", "cardinality": "many-to-one"},
+    {"from": "links.movie_id", "to": "movies.movie_id", "cardinality": "one-to-one"}
+  ]
+}

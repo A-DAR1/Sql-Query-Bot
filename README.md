@@ -39,6 +39,7 @@ Streamlit Community Cloud -> Groq-hosted Qwen -> Supabase Postgres
 ```text
 .
 |-- app.py                         # Streamlit entry point
+|-- pyproject.toml                 # Installable Python package metadata
 |-- src/iqlytics/
 |   |-- query_engine.py            # End-to-end orchestration
 |   |-- ner.py                     # Named entity extraction
@@ -74,6 +75,7 @@ source .venv/bin/activate
 .\.venv\Scripts\Activate.ps1
 
 python -m pip install -r requirements.txt
+python -m pip install -e . --no-deps
 ```
 
 Then create a local configuration file:
@@ -123,7 +125,7 @@ The most important environment variables are documented in [.env.example](.env.e
 | `QUERY_TIMEOUT_SECONDS` | Database statement timeout |
 | `AUDIT_SQL_ENABLED` | Writes audit records to Supabase when enabled |
 
-RAG embeddings are created at application startup and kept in memory. If `sentence-transformers` is installed, the configured transformer model is used; otherwise the application uses its deterministic lightweight hashing embedder. No external vector database is required.
+RAG embeddings are created at application startup, kept in memory, and generated with a deterministic lightweight hashing embedder. No external vector database is required.
 
 ## Testing
 

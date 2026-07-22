@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iqlytics-query-bot"
+version = "0.1.0"
+description = "Natural-language MovieLens analytics with guarded PostgreSQL queries"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.36,<2",
+    "pandas>=2.2,<3",
+    "requests>=2.32,<3",
+    "python-dotenv>=1.0,<2",
+    "sqlparse>=0.5,<1",
+    "psycopg[binary]>=3.2,<4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
