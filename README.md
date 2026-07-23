@@ -1,6 +1,6 @@
-# Iqlytics Query Bot
+# SQL Query Bot
 
-Iqlytics is a natural-language analytics assistant for the MovieLens dataset. It turns plain-English questions into validated, read-only PostgreSQL, executes them against Supabase, and returns both a concise explanation and the underlying result set.
+This is a natural-language analytics assistant for the MovieLens dataset. It turns plain-English questions into validated, read-only PostgreSQL, executes them against Supabase, and returns both a concise explanation and the underlying result set.
 
 The project combines schema-aware prompting, lightweight named entity recognition, retrieval-augmented generation, SQL safety checks, and query observability in a Streamlit interface.
 
