@@ -1,6 +1,6 @@
 import unittest
 
-from iqlytics.ner import extract_entities
+from sql_query_bot.ner import extract_entities
 
 
 class EntityExtractionTests(unittest.TestCase):

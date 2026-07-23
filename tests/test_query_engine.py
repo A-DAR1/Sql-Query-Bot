@@ -4,9 +4,9 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from iqlytics.config import AppConfig
-from iqlytics.db.postgres import QueryResult
-from iqlytics.query_engine import QueryEngine
+from sql_query_bot.config import AppConfig
+from sql_query_bot.db.postgres import QueryResult
+from sql_query_bot.query_engine import QueryEngine
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]

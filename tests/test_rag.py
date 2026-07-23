@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from iqlytics.rag import ContextChunk, LocalRagRetriever, _vectorize
+from sql_query_bot.rag import ContextChunk, LocalRagRetriever, _vectorize
 
 
 class RagTests(unittest.TestCase):

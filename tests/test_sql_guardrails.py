@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from iqlytics.sql_guardrails import SqlGuardrails
+from sql_query_bot.sql_guardrails import SqlGuardrails
 
 
 TABLES = {

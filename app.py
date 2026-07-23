@@ -13,12 +13,12 @@ if str(SRC_ROOT) not in sys.path:
 import pandas as pd
 import streamlit as st
 
-from iqlytics.audit import CompositeAuditLogger, JsonlAuditLogger, PostgresAuditLogger
-from iqlytics.config import AppConfig
-from iqlytics.db.postgres import PostgresClient
-from iqlytics.llm import build_llm_client
-from iqlytics.query_engine import QueryEngine, QueryEngineError, QueryResponse
-from iqlytics.rag import LocalRagRetriever
+from sql_query_bot.audit import CompositeAuditLogger, JsonlAuditLogger, PostgresAuditLogger
+from sql_query_bot.config import AppConfig
+from sql_query_bot.db.postgres import PostgresClient
+from sql_query_bot.llm import build_llm_client
+from sql_query_bot.query_engine import QueryEngine, QueryEngineError, QueryResponse
+from sql_query_bot.rag import LocalRagRetriever
 
 try:
     import sqlparse

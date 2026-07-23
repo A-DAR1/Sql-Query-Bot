@@ -3,7 +3,7 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "iqlytics-query-bot"
+name = "sql-query-bot"
 version = "0.1.0"
 description = "Natural-language MovieLens analytics with guarded PostgreSQL queries"
 readme = "README.md"

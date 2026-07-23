@@ -40,7 +40,7 @@ Streamlit Community Cloud -> Groq-hosted Qwen -> Supabase Postgres
 .
 |-- app.py                         # Streamlit entry point
 |-- pyproject.toml                 # Installable Python package metadata
-|-- src/iqlytics/
+|-- src/sql_query_bot/
 |   |-- query_engine.py            # End-to-end orchestration
 |   |-- ner.py                     # Named entity extraction
 |   |-- rag.py                     # Context chunking, embedding, and retrieval
